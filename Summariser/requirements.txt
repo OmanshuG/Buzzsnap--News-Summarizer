@@ -1,0 +1,7 @@
+streamlit
+pymongo
+python-dotenv
+newspaper3k
+beautifulsoup4
+nltk
+trafilatura
